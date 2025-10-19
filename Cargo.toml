@@ -2,5 +2,9 @@
 name = "mcp300x"
 version = "0.1.0"
 edition = "2024"
+description = "a no_std library for the mcp3004 and mcp3008 ADCs"
+license = "GPL-3.0"
+repository = "https://github.com/dewey4iv/mcp300x"
+readme = "README.md"
 
 [dependencies]
